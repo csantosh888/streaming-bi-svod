@@ -1,31 +1,42 @@
 # Streaming BI Project (SVoD)
 
-This repo contains analyses and materials for an 8-session BI project focused on the Streaming Video on Demand (SVoD) industry (Netflix, Hulu, Prime Video, Disney+).
+## Project Overview
 
-## Structure
+This project analyzes the content strategy of major streaming platforms using publicly available datasets.
+
+## Objective
+
+Identifying the strategic opportunities for Disney+
+
+## Datasets
+
+Movies and TV Shows on streaming platforms.
+
+## Methodology
+
+- Data Cleaning
+- Exploratory Data Analysis
+- Platform Comparison
+- Strategic Recommendation
+
+## Key Findings
+
+- Disney+ has very limited number of contents.
+- Disney+ focuses on franchise-driven contents.
+- Disney+ should increase investment in original contents to grow its content library.
+
+## Repository Structure
 ```
 streaming-bi-template/
 ├─ notebooks/        # Jupyter notebooks
-├─ data/             # Raw / interim data (excluded from git by default)
-├─ src/              # Reusable helper functions
-├─ figures/          # Exported charts
+├─ data/             
+   ├─ raw/           # Contains raw data
+   └─ cleaned/       # Contains cleaned data
+├─ visuals/          # Exported charts
 ├─ requirements.txt  # Python dependencies
 └─ README.md         # This file
 ```
 
-## Quick Start
-1. Create and activate a virtual environment:
-   ```bash
-   python -m venv .venv
-   source .venv/bin/activate  # Windows: .venv\Scripts\activate
-   pip install -r requirements.txt
-   ```
-2. Launch Jupyter:
-   ```bash
-   jupyter notebook
-   ```
-3. Open `notebooks/01_explore.ipynb` and run the first cell.
+## Tools Used
 
-## Notes
-- Keep large datasets out of git. Use `data/` (gitignored).
-- Save charts to `figures/` for use in the presentation deck.
+Python, Pandas, Matplotlib, Jupyter Notebook
